@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Physics Engine MRUA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Physics Engine</h1>
+
+        <p class="autor">
+            Proyecto de Dinamica by Elvis,Johan,Yomaira,Kevin,Robert
+             <strong>
+        </p>
+
+        <p class="subtitulo">
+            Deja vacío el dato que deseas calcular
+        </p>
+
+        <input type="number" id="vo" placeholder="Velocidad Inicial (m/s)">
+
+        <input type="number" id="vf" placeholder="Velocidad Final (m/s)">
+
+        <input type="number" id="a" placeholder="Aceleración (m/s²)">
+
+        <input type="number" id="t" placeholder="Tiempo (s)">
+
+        <input type="number" id="x" placeholder="Distancia (m)">
+
+        <button onclick="calcular()">
+
+            Calcular
+
+        </button>
+
+        <div id="resultado"></div>
+
+        <canvas id="grafica"></canvas>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
